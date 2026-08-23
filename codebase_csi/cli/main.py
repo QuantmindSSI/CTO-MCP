@@ -11,6 +11,11 @@ import json
 from pathlib import Path
 from typing import Optional
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 from codebase_csi import __version__, AICodeDetector
 from codebase_csi.core.models import ScanConfiguration
 from codebase_csi.utils.logger import setup_logging, get_logger
