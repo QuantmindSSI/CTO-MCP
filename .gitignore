@@ -24,9 +24,10 @@ htmlcov/
 # Editor and OS noise
 .DS_Store
 .idea/
-.vscode/
 *.swp
 
 # mutmut mutation-testing sandbox and cache
 mutants/
 .mutmut-cache
+config.bat
+node_modules
